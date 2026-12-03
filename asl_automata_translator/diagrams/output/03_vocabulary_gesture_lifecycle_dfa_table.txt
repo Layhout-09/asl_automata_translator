@@ -1,0 +1,12 @@
+Gesture lifecycle DFA: start=IDLE  accepting=['COMMITTED']
+state     | symbol            | next
+--------------------------------------
+IDLE      | HOLD, NO_HAND     | IDLE
+IDLE      | CAND, REARM       | TRACKING
+IDLE      | READY             | COMMITTED
+TRACKING  | NO_HAND           | IDLE
+TRACKING  | CAND, HOLD, REARM | TRACKING
+TRACKING  | READY             | COMMITTED
+COMMITTED | NO_HAND           | IDLE
+COMMITTED | CAND, REARM       | TRACKING
+COMMITTED | HOLD, READY       | COMMITTED

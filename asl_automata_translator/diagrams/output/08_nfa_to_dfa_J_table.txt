@@ -1,0 +1,20 @@
+J stroke DFA (from subset construction): start=D0  accepting=['D3', 'D4', 'D5', 'D6']
+state | symbol    | next
+--------------------------
+D0    | D         | D1
+D0    | DL        | D2
+D1    | D         | D1
+D1    | DL        | D3
+D1    | L, UL     | D4
+D1    | U         | D5
+D2    | D, DL     | D2
+D2    | L, U, UL  | D5
+D3    | D         | D2
+D3    | DL        | D3
+D3    | L, UL     | D4
+D3    | U         | D5
+D4    | L, UL     | D4
+D4    | U         | D5
+D4    | DL        | D6
+D5    | L, U, UL  | D5
+D6    | DL, L, UL | D6

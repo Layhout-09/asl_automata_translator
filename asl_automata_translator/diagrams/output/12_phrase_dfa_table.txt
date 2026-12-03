@@ -1,0 +1,21 @@
+Phrase DFA (from subset construction): start=D0  accepting=['D11', 'D13', 'D14', 'D15', 'D16', 'D17', 'D18', 'D3', 'D9']
+state | symbol     | next
+---------------------------
+D0    | HELLO      | D1
+D0    | I-ME       | D2
+D0    | THANK-YOU  | D3
+D0    | YOU        | D4
+D1    | HOW        | D5
+D2    | HOME       | D6
+D2    | LIKE       | D7
+D2    | NEED       | D8
+D2    | UNDERSTAND | D9
+D2    | WANT       | D10
+D3    | FRIEND     | D11
+D4    | NAME       | D12
+D5    | YOU        | D13
+D6    | WHERE      | D14
+D7    | FOOD       | D15
+D8    | HELP       | D16
+D10   | WATER      | D17
+D12   | WHAT       | D18

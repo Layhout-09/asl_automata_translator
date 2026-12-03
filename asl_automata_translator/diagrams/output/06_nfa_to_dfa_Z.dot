@@ -1,0 +1,36 @@
+digraph "Z stroke DFA (from subset construction)" {
+  rankdir=LR;
+  labelloc="t"; fontname="Helvetica"; fontsize=14;
+  label="Z stroke DFA (from subset construction)";
+  node [shape=circle, fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=10];
+  __start [shape=point, label=""];
+  "D0";
+  "D1";
+  "D2";
+  "D3";
+  "D4";
+  "D5" [shape=doublecircle];
+  "D6";
+  "D7" [shape=doublecircle];
+  __start -> "D0";
+  "D0" -> "D1" [label="DR, R, UR"];
+  "D1" -> "D2" [label="D, DL"];
+  "D1" -> "D1" [label="DR, R, UR"];
+  "D1" -> "D3" [label="L"];
+  "D2" -> "D2" [label="D"];
+  "D2" -> "D4" [label="DL"];
+  "D2" -> "D5" [label="DR, R, UR"];
+  "D2" -> "D6" [label="L"];
+  "D3" -> "D3" [label="D, DL, L"];
+  "D3" -> "D5" [label="DR, R, UR"];
+  "D4" -> "D2" [label="D"];
+  "D4" -> "D4" [label="DL"];
+  "D4" -> "D7" [label="DR, R, UR"];
+  "D4" -> "D6" [label="L"];
+  "D5" -> "D5" [label="DR, R, UR"];
+  "D6" -> "D3" [label="D"];
+  "D6" -> "D6" [label="DL, L"];
+  "D6" -> "D7" [label="DR, R, UR"];
+  "D7" -> "D7" [label="DR, R, UR"];
+}

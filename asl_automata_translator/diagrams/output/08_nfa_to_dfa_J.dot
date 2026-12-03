@@ -1,0 +1,33 @@
+digraph "J stroke DFA (from subset construction)" {
+  rankdir=LR;
+  labelloc="t"; fontname="Helvetica"; fontsize=14;
+  label="J stroke DFA (from subset construction)";
+  node [shape=circle, fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=10];
+  __start [shape=point, label=""];
+  "D0";
+  "D1";
+  "D2";
+  "D3" [shape=doublecircle];
+  "D4" [shape=doublecircle];
+  "D5" [shape=doublecircle];
+  "D6" [shape=doublecircle];
+  __start -> "D0";
+  "D0" -> "D1" [label="D"];
+  "D0" -> "D2" [label="DL"];
+  "D1" -> "D1" [label="D"];
+  "D1" -> "D3" [label="DL"];
+  "D1" -> "D4" [label="L, UL"];
+  "D1" -> "D5" [label="U"];
+  "D2" -> "D2" [label="D, DL"];
+  "D2" -> "D5" [label="L, U, UL"];
+  "D3" -> "D2" [label="D"];
+  "D3" -> "D3" [label="DL"];
+  "D3" -> "D4" [label="L, UL"];
+  "D3" -> "D5" [label="U"];
+  "D4" -> "D6" [label="DL"];
+  "D4" -> "D4" [label="L, UL"];
+  "D4" -> "D5" [label="U"];
+  "D5" -> "D5" [label="L, U, UL"];
+  "D6" -> "D6" [label="DL, L, UL"];
+}

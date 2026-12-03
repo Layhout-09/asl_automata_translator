@@ -1,0 +1,9 @@
+Fingerspelling DFA: start=F0  accepting=['F0', 'F2']
+state | symbol  | next
+------------------------
+F0    | A–Z     | F1
+F1    | <SPACE> | F0
+F1    | A–Z     | F1
+F1    | <END>   | F2
+F2    | <SPACE> | F0
+F2    | A–Z     | F1

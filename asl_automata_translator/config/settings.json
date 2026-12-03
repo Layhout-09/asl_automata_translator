@@ -1,0 +1,52 @@
+{
+  "camera": {"index": 0, "width": 640, "height": 480, "mirror": true},
+  "detector": {
+    "model_path": "models/hand_landmarker.task",
+    "max_hands": 2,
+    "min_detection_confidence": 0.6,
+    "min_presence_confidence": 0.5,
+    "min_tracking_confidence": 0.5,
+    "min_hand_score": 0.6
+  },
+  "signer": {"dominant_hand": "Right"},
+  "models": {"static": "models/static_svm.joblib", "dynamic": "models/dynamic_svm.joblib"},
+  "static_segmentation": {
+    "vote_window": 9,
+    "min_vote_ratio": 0.7,
+    "min_confidence": 0.6,
+    "min_duration_s": 0.35,
+    "cooldown_s": 0.5,
+    "missing_tolerance_s": 0.2,
+    "motion_threshold": 1.2
+  },
+  "dynamic_segmentation": {
+    "start_frames": 3,
+    "pre_buffer_frames": 3,
+    "min_length_s": 0.3,
+    "max_length_s": 3.5,
+    "motion_threshold": 1.5,
+    "end_still_s": 0.5,
+    "end_gap_s": 0.5,
+    "hold_s": 1.2,
+    "rearm_gap_s": 0.5,
+    "min_confidence": 0.55,
+    "resample_points": 16
+  },
+  "trajectory": {
+    "start_speed": 2.0,
+    "end_still_s": 0.25,
+    "end_gap_s": 0.2,
+    "max_length_s": 3.0,
+    "min_points": 8,
+    "min_stroke_palms": 0.9,
+    "smooth_window": 3,
+    "require_handshape": true,
+    "aspect_ratio": 1.3333
+  },
+  "dynamic_letters": {
+    "J": {"tip": 20, "start_handshapes": ["I"], "description": "I handshape (pinky up); pinky traces a J"},
+    "Z": {"tip": 8, "start_handshapes": ["D"], "description": "index finger traces a Z"}
+  },
+  "fingerspelling": {"auto_finish_word_s": 0},
+  "phrases": {"timeout_s": 3.0}
+}

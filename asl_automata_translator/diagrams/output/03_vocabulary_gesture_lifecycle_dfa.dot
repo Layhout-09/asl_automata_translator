@@ -1,0 +1,21 @@
+digraph "Gesture lifecycle DFA" {
+  rankdir=LR;
+  labelloc="t"; fontname="Helvetica"; fontsize=14;
+  label="Gesture lifecycle DFA";
+  node [shape=circle, fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=10];
+  __start [shape=point, label=""];
+  "IDLE";
+  "TRACKING";
+  "COMMITTED" [shape=doublecircle];
+  __start -> "IDLE";
+  "IDLE" -> "TRACKING" [label="CAND, REARM"];
+  "IDLE" -> "IDLE" [label="HOLD, NO_HAND"];
+  "IDLE" -> "COMMITTED" [label="READY"];
+  "TRACKING" -> "TRACKING" [label="CAND, HOLD, REARM"];
+  "TRACKING" -> "IDLE" [label="NO_HAND"];
+  "TRACKING" -> "COMMITTED" [label="READY"];
+  "COMMITTED" -> "TRACKING" [label="CAND, REARM"];
+  "COMMITTED" -> "COMMITTED" [label="HOLD, READY"];
+  "COMMITTED" -> "IDLE" [label="NO_HAND"];
+}

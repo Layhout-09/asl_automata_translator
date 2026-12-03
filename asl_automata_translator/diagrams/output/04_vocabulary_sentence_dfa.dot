@@ -1,0 +1,16 @@
+digraph "Sentence DFA (vocabulary)" {
+  rankdir=LR;
+  labelloc="t"; fontname="Helvetica"; fontsize=14;
+  label="Sentence DFA (vocabulary)";
+  node [shape=circle, fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=10];
+  __start [shape=point, label=""];
+  "S0";
+  "S1";
+  "S2" [shape=doublecircle];
+  __start -> "S0";
+  "S0" -> "S1" [label="DRINK, EAT, FOOD, FRIEND, HELLO, HELP, HOME, HOW, I-ME, LEARN, LIKE, LOVE, NAME, NEED, NO, PLEASE, SCHOOL, SORRY, THANK-YOU, UNDERSTAND, WANT, WATER, WHAT, WHEN, WHERE, WHO, WHY, WORK, YES, YOU"];
+  "S1" -> "S2" [label="<END>"];
+  "S1" -> "S1" [label="DRINK, EAT, FOOD, FRIEND, HELLO, HELP, HOME, HOW, I-ME, LEARN, LIKE, LOVE, NAME, NEED, NO, PLEASE, SCHOOL, SORRY, THANK-YOU, UNDERSTAND, WANT, WATER, WHAT, WHEN, WHERE, WHO, WHY, WORK, YES, YOU"];
+  "S2" -> "S1" [label="DRINK, EAT, FOOD, FRIEND, HELLO, HELP, HOME, HOW, I-ME, LEARN, LIKE, LOVE, NAME, NEED, NO, PLEASE, SCHOOL, SORRY, THANK-YOU, UNDERSTAND, WANT, WATER, WHAT, WHEN, WHERE, WHO, WHY, WORK, YES, YOU"];
+}

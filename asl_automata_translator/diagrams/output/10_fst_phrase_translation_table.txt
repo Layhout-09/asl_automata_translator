@@ -1,0 +1,30 @@
+Phrase FST (gloss to English): start=ROOT accepting=['DONE']  (· = space, ε = no output)
+state              | input          | next               | output
+----------------------------------------------------------------------
+ROOT               | HELLO          | HELLO              | ε
+ROOT               | I-ME           | I-ME               | ε
+ROOT               | THANK-YOU      | THANK-YOU          | ε
+ROOT               | YOU            | YOU                | ε
+I-ME               | HOME           | I-ME HOME          | ε
+I-ME               | LIKE           | I-ME LIKE          | ε
+I-ME               | NEED           | I-ME NEED          | ε
+I-ME               | UNDERSTAND     | I-ME UNDERSTAND    | ε
+I-ME               | WANT           | I-ME WANT          | ε
+I-ME NEED          | HELP           | I-ME NEED HELP     | ε
+I-ME NEED HELP     | <END>          | DONE               | I·need·help.
+I-ME WANT          | WATER          | I-ME WANT WATER    | ε
+I-ME WANT WATER    | <END>          | DONE               | I·want·water.
+I-ME UNDERSTAND    | <END>          | DONE               | I·understand.
+I-ME LIKE          | FOOD           | I-ME LIKE FOOD     | ε
+I-ME LIKE FOOD     | <END>          | DONE               | I·like·food.
+YOU                | NAME           | YOU NAME           | ε
+YOU NAME           | WHAT           | YOU NAME WHAT      | ε
+YOU NAME WHAT      | <END>          | DONE               | What·is·your·name?
+I-ME HOME          | WHERE          | I-ME HOME WHERE    | ε
+I-ME HOME WHERE    | <END>          | DONE               | Where·is·my·home?
+HELLO              | HOW            | HELLO HOW          | ε
+HELLO HOW          | YOU            | HELLO HOW YOU      | ε
+HELLO HOW YOU      | <END>          | DONE               | Hello,·how·are·you?
+THANK-YOU          | <END>          | DONE               | Thank·you.
+THANK-YOU          | FRIEND         | THANK-YOU FRIEND   | ε
+THANK-YOU FRIEND   | <END>          | DONE               | Thank·you,·friend.

@@ -1,0 +1,78 @@
+{
+ "created": "2026-12-03T14:46:37",
+ "split": "test",
+ "measured": true,
+ "static_letters": {
+  "n": 48,
+  "correct": 40,
+  "extra_commits": 0,
+  "confusions": {
+   "A->none": 1,
+   "H->none": 2,
+   "O->none": 1,
+   "P->none": 1,
+   "Q->G": 1,
+   "R->U": 1,
+   "R->none": 1
+  },
+  "accuracy": 0.8333333333333334,
+  "latency": {
+   "n": 42,
+   "mean_s": 0.6485238095238096,
+   "p95_s": 1.4834
+  }
+ },
+ "dynamic_letters_JZ": {
+  "n": 20,
+  "correct": 2,
+  "accuracy": 0.1,
+  "note": "uses all recorded J/Z clips (trajectory automata need no training, so no split)"
+ },
+ "vocabulary_signs": {
+  "n": 0,
+  "correct": 0,
+  "extra_commits": 0,
+  "accuracy": null,
+  "latency": {
+   "n": 0
+  }
+ },
+ "phrases": {
+  "n": 0,
+  "correct": 0,
+  "skipped_missing_clips": [
+   "NEED_HELP",
+   "WANT_WATER",
+   "UNDERSTAND",
+   "LIKE_FOOD",
+   "YOUR_NAME",
+   "WHERE_HOME",
+   "HELLO_HOW_YOU",
+   "THANK_YOU",
+   "THANK_YOU_FRIEND"
+  ],
+  "accuracy": null
+ },
+ "false_triggers": {
+  "alphabet": {
+   "commits": 0,
+   "minutes": 0.333,
+   "false_triggers_per_min": 0.0
+  },
+  "vocabulary": {
+   "commits": 0,
+   "minutes": 0.333,
+   "false_triggers_per_min": 0.0
+  },
+  "phrase": {
+   "commits": 0,
+   "minutes": 0.333,
+   "false_triggers_per_min": 0.0
+  }
+ },
+ "processing_ms_per_frame": {
+  "mean": 0.34960288158312486,
+  "p95": 0.6052300072042273,
+  "frames": 8919
+ }
+}

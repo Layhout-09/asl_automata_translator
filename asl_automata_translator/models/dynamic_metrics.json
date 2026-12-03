@@ -1,0 +1,109 @@
+{
+ "target": "dynamic",
+ "split_mode": "recording-level (NOT participant-independent)",
+ "seed": 0,
+ "C": 10.0,
+ "trained_at": "2026-12-03T15:16:37",
+ "counts": {
+  "train": 45,
+  "val": 15,
+  "test": 15
+ },
+ "participants": {
+  "train": [
+   "P01"
+  ],
+  "val": [
+   "P01"
+  ],
+  "test": [
+   "P01"
+  ]
+ },
+ "splits": {
+  "val": {
+   "accuracy": 1.0,
+   "macro_f1": 1.0,
+   "per_class": {
+    "HELLO": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 2.0
+    },
+    "J": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 2.0
+    },
+    "PLEASE": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 2.0
+    },
+    "THANK-YOU": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 2.0
+    },
+    "Z": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 2.0
+    },
+    "_IDLE": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 5.0
+    }
+   }
+  },
+  "test": {
+   "accuracy": 1.0,
+   "macro_f1": 1.0,
+   "per_class": {
+    "HELLO": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 2.0
+    },
+    "J": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 2.0
+    },
+    "PLEASE": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 2.0
+    },
+    "THANK-YOU": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 2.0
+    },
+    "Z": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 2.0
+    },
+    "_IDLE": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 5.0
+    }
+   }
+  }
+ }
+}

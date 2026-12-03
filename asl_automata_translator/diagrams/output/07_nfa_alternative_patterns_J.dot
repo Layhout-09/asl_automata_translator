@@ -1,0 +1,26 @@
+digraph "J stroke NFA" {
+  rankdir=LR;
+  labelloc="t"; fontname="Helvetica"; fontsize=14;
+  label="J stroke NFA";
+  node [shape=circle, fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=10];
+  __start [shape=point, label=""];
+  "q0";
+  "a0";
+  "a1";
+  "a2" [shape=doublecircle];
+  "b0";
+  "b1";
+  "b2" [shape=doublecircle];
+  __start -> "q0";
+  "q0" -> "a0" [label="ε"];
+  "q0" -> "b0" [label="ε"];
+  "a0" -> "a1" [label="D"];
+  "a1" -> "a1" [label="D"];
+  "a1" -> "a2" [label="DL, L, UL"];
+  "a2" -> "a2" [label="DL, L, UL"];
+  "b0" -> "b1" [label="D, DL"];
+  "b1" -> "b1" [label="D, DL"];
+  "b1" -> "b2" [label="L, U, UL"];
+  "b2" -> "b2" [label="L, U, UL"];
+}

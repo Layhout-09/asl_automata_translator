@@ -1,0 +1,21 @@
+J stroke NFA: start=q0 accepting=['a2', 'b2']
+state          | symbol | next-set
+q0             | ε    | {a0,b0}
+a0             | D    | {a1}
+a1             | D    | {a1}
+a1             | DL   | {a2}
+a1             | L    | {a2}
+a1             | UL   | {a2}
+a2             | DL   | {a2}
+a2             | L    | {a2}
+a2             | UL   | {a2}
+b0             | D    | {b1}
+b0             | DL   | {b1}
+b1             | D    | {b1}
+b1             | DL   | {b1}
+b1             | L    | {b2}
+b1             | U    | {b2}
+b1             | UL   | {b2}
+b2             | L    | {b2}
+b2             | U    | {b2}
+b2             | UL   | {b2}

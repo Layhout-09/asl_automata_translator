@@ -1,0 +1,7 @@
+Sentence DFA (vocabulary): start=S0  accepting=['S2']
+state | symbol                                                                                                                                                                                            | next
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+S0    | DRINK, EAT, FOOD, FRIEND, HELLO, HELP, HOME, HOW, I-ME, LEARN, LIKE, LOVE, NAME, NEED, NO, PLEASE, SCHOOL, SORRY, THANK-YOU, UNDERSTAND, WANT, WATER, WHAT, WHEN, WHERE, WHO, WHY, WORK, YES, YOU | S1
+S1    | DRINK, EAT, FOOD, FRIEND, HELLO, HELP, HOME, HOW, I-ME, LEARN, LIKE, LOVE, NAME, NEED, NO, PLEASE, SCHOOL, SORRY, THANK-YOU, UNDERSTAND, WANT, WATER, WHAT, WHEN, WHERE, WHO, WHY, WORK, YES, YOU | S1
+S1    | <END>                                                                                                                                                                                             | S2
+S2    | DRINK, EAT, FOOD, FRIEND, HELLO, HELP, HOME, HOW, I-ME, LEARN, LIKE, LOVE, NAME, NEED, NO, PLEASE, SCHOOL, SORRY, THANK-YOU, UNDERSTAND, WANT, WATER, WHAT, WHEN, WHERE, WHO, WHY, WORK, YES, YOU | S1

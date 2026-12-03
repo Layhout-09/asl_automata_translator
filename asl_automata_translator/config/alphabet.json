@@ -1,0 +1,31 @@
+{
+  "note": "Handshape descriptions are brief reminders for data collection. Verify every letter against a reliable fingerspelling chart (e.g. Lifeprint / ASL University, Handspeak, Signing Savvy) before recording. J and Z are DYNAMIC: the handshape stays (I for J, index/D-like for Z) while the hand traces the letter.",
+  "letters": [
+    {"letter": "A", "kind": "static", "handshape": "Fist, thumb resting along the side of the index finger", "confusable_with": ["E", "S", "T", "M", "N"]},
+    {"letter": "B", "kind": "static", "handshape": "Flat hand, fingers together and up, thumb folded across the palm", "confusable_with": []},
+    {"letter": "C", "kind": "static", "handshape": "Hand curved into a C", "confusable_with": ["O"]},
+    {"letter": "D", "kind": "static", "handshape": "Index finger up; other fingertips touch the thumb", "confusable_with": ["Z-start"]},
+    {"letter": "E", "kind": "static", "handshape": "Fingertips curled down onto the thumb", "confusable_with": ["A", "S", "T", "M", "N"]},
+    {"letter": "F", "kind": "static", "handshape": "Thumb and index touch in a circle; other three fingers up", "confusable_with": []},
+    {"letter": "G", "kind": "static", "handshape": "Index finger and thumb pointing sideways, parallel", "confusable_with": ["Q"]},
+    {"letter": "H", "kind": "static", "handshape": "Index and middle fingers together pointing sideways", "confusable_with": ["U"]},
+    {"letter": "I", "kind": "static", "handshape": "Fist with pinky finger up", "confusable_with": ["J-start"]},
+    {"letter": "J", "kind": "dynamic", "handshape": "I handshape; pinky traces a J (down then curving back)", "confusable_with": ["I"]},
+    {"letter": "K", "kind": "static", "handshape": "Index and middle fingers up in a V, thumb between them", "confusable_with": ["P", "V"]},
+    {"letter": "L", "kind": "static", "handshape": "Index finger up, thumb out (L shape)", "confusable_with": []},
+    {"letter": "M", "kind": "static", "handshape": "Fist, thumb tucked under three fingers", "confusable_with": ["N", "S", "T", "A"]},
+    {"letter": "N", "kind": "static", "handshape": "Fist, thumb tucked under two fingers", "confusable_with": ["M", "S", "T", "A"]},
+    {"letter": "O", "kind": "static", "handshape": "All fingertips touch the thumb forming an O", "confusable_with": ["C"]},
+    {"letter": "P", "kind": "static", "handshape": "Like K but pointing downward", "confusable_with": ["K", "Q"]},
+    {"letter": "Q", "kind": "static", "handshape": "Like G but pointing downward", "confusable_with": ["G", "P"]},
+    {"letter": "R", "kind": "static", "handshape": "Index and middle fingers crossed", "confusable_with": ["U", "V"]},
+    {"letter": "S", "kind": "static", "handshape": "Fist with thumb across the front of the fingers", "confusable_with": ["A", "E", "T", "M", "N"]},
+    {"letter": "T", "kind": "static", "handshape": "Fist with thumb between index and middle fingers", "confusable_with": ["A", "S", "M", "N"]},
+    {"letter": "U", "kind": "static", "handshape": "Index and middle fingers up and together", "confusable_with": ["V", "R", "H"]},
+    {"letter": "V", "kind": "static", "handshape": "Index and middle fingers up and apart (peace sign)", "confusable_with": ["U", "K", "R"]},
+    {"letter": "W", "kind": "static", "handshape": "Index, middle and ring fingers up and apart", "confusable_with": []},
+    {"letter": "X", "kind": "static", "handshape": "Index finger hooked, other fingers in a fist", "confusable_with": []},
+    {"letter": "Y", "kind": "static", "handshape": "Thumb and pinky out, other fingers folded", "confusable_with": []},
+    {"letter": "Z", "kind": "dynamic", "handshape": "Index finger extended; traces a Z in the air", "confusable_with": ["D"]}
+  ]
+}

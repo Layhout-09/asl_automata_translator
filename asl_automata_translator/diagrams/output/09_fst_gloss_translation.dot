@@ -1,0 +1,16 @@
+digraph "Gloss FST (vocabulary to English)" {
+  rankdir=LR;
+  labelloc="t"; fontname="Helvetica"; fontsize=14;
+  label="Gloss FST (vocabulary to English)";
+  node [shape=circle, fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=10];
+  __start [shape=point, label=""];
+  "G0";
+  "G1";
+  "G2" [shape=doublecircle];
+  __start -> "G0";
+  "G0" -> "G1" [label="DRINK / Drink\nEAT / Eat\nFOOD / Food\nFRIEND / Friend\nHELLO / Hello\nHELP / Help\nHOME / Home\nHOW / How\n... +22 more (see transition table)"];
+  "G1" -> "G1" [label="DRINK / ·drink\nEAT / ·eat\nFOOD / ·food\nFRIEND / ·friend\nHELLO / ·hello\nHELP / ·help\nHOME / ·home\nHOW / ·how\n... +22 more (see transition table)"];
+  "G2" -> "G1" [label="DRINK / ·Drink\nEAT / ·Eat\nFOOD / ·Food\nFRIEND / ·Friend\nHELLO / ·Hello\nHELP / ·Help\nHOME / ·Home\nHOW / ·How\n... +22 more (see transition table)"];
+  "G1" -> "G2" [label="<END> / ε"];
+}

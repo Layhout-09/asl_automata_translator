@@ -1,0 +1,35 @@
+digraph "Z stroke NFA" {
+  rankdir=LR;
+  labelloc="t"; fontname="Helvetica"; fontsize=14;
+  label="Z stroke NFA";
+  node [shape=circle, fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=10];
+  __start [shape=point, label=""];
+  "q0";
+  "a0";
+  "a1";
+  "a2";
+  "a3" [shape=doublecircle];
+  "b0";
+  "b1";
+  "b2";
+  "b3";
+  "b4" [shape=doublecircle];
+  __start -> "q0";
+  "q0" -> "a0" [label="ε"];
+  "q0" -> "b0" [label="ε"];
+  "a0" -> "a1" [label="DR, R, UR"];
+  "a1" -> "a1" [label="DR, R, UR"];
+  "a1" -> "a2" [label="D, DL, L"];
+  "a2" -> "a2" [label="D, DL, L"];
+  "a2" -> "a3" [label="DR, R, UR"];
+  "a3" -> "a3" [label="DR, R, UR"];
+  "b0" -> "b1" [label="DR, R, UR"];
+  "b1" -> "b1" [label="DR, R, UR"];
+  "b1" -> "b2" [label="D, DL"];
+  "b2" -> "b2" [label="D, DL"];
+  "b2" -> "b3" [label="DL, L"];
+  "b3" -> "b3" [label="DL, L"];
+  "b3" -> "b4" [label="DR, R, UR"];
+  "b4" -> "b4" [label="DR, R, UR"];
+}

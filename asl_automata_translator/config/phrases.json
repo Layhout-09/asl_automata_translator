@@ -1,0 +1,14 @@
+{
+  "note": "LIMITED PREDEFINED PHRASE PATTERNS, not unrestricted ASL grammar translation. 'gloss' is a sequence of vocabulary sign IDs in the order they are signed; 'english' is a fixed English rendering. ASL word order and grammar differ from English (e.g. WHAT IS YOUR NAME is commonly glossed YOU NAME WHAT, with question marking on the face). The gloss orders below are a configurable starting point: verify them with a fluent signer and edit this file. Possessives (MY/YOUR) are not in the vocabulary and are approximated with I-ME / YOU.",
+  "phrases": [
+    {"id": "NEED_HELP", "gloss": ["I-ME", "NEED", "HELP"], "english": "I need help."},
+    {"id": "WANT_WATER", "gloss": ["I-ME", "WANT", "WATER"], "english": "I want water."},
+    {"id": "UNDERSTAND", "gloss": ["I-ME", "UNDERSTAND"], "english": "I understand."},
+    {"id": "LIKE_FOOD", "gloss": ["I-ME", "LIKE", "FOOD"], "english": "I like food."},
+    {"id": "YOUR_NAME", "gloss": ["YOU", "NAME", "WHAT"], "english": "What is your name?"},
+    {"id": "WHERE_HOME", "gloss": ["I-ME", "HOME", "WHERE"], "english": "Where is my home?"},
+    {"id": "HELLO_HOW_YOU", "gloss": ["HELLO", "HOW", "YOU"], "english": "Hello, how are you?"},
+    {"id": "THANK_YOU", "gloss": ["THANK-YOU"], "english": "Thank you."},
+    {"id": "THANK_YOU_FRIEND", "gloss": ["THANK-YOU", "FRIEND"], "english": "Thank you, friend."}
+  ]
+}

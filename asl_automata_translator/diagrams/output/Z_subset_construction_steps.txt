@@ -1,0 +1,40 @@
+source | symbol | move(S,a) | eps-closure | target
+D0 | DR | {a1,b1} | {a1,b1} | D1 (new)
+D0 | R | {a1,b1} | {a1,b1} | D1
+D0 | UR | {a1,b1} | {a1,b1} | D1
+D1 | D | {a2,b2} | {a2,b2} | D2 (new)
+D1 | DL | {a2,b2} | {a2,b2} | D2
+D1 | DR | {a1,b1} | {a1,b1} | D1
+D1 | L | {a2} | {a2} | D3 (new)
+D1 | R | {a1,b1} | {a1,b1} | D1
+D1 | UR | {a1,b1} | {a1,b1} | D1
+D2 | D | {a2,b2} | {a2,b2} | D2
+D2 | DL | {a2,b2,b3} | {a2,b2,b3} | D4 (new)
+D2 | DR | {a3} | {a3} | D5 (new)
+D2 | L | {a2,b3} | {a2,b3} | D6 (new)
+D2 | R | {a3} | {a3} | D5
+D2 | UR | {a3} | {a3} | D5
+D3 | D | {a2} | {a2} | D3
+D3 | DL | {a2} | {a2} | D3
+D3 | DR | {a3} | {a3} | D5
+D3 | L | {a2} | {a2} | D3
+D3 | R | {a3} | {a3} | D5
+D3 | UR | {a3} | {a3} | D5
+D4 | D | {a2,b2} | {a2,b2} | D2
+D4 | DL | {a2,b2,b3} | {a2,b2,b3} | D4
+D4 | DR | {a3,b4} | {a3,b4} | D7 (new)
+D4 | L | {a2,b3} | {a2,b3} | D6
+D4 | R | {a3,b4} | {a3,b4} | D7
+D4 | UR | {a3,b4} | {a3,b4} | D7
+D5 | DR | {a3} | {a3} | D5
+D5 | R | {a3} | {a3} | D5
+D5 | UR | {a3} | {a3} | D5
+D6 | D | {a2} | {a2} | D3
+D6 | DL | {a2,b3} | {a2,b3} | D6
+D6 | DR | {a3,b4} | {a3,b4} | D7
+D6 | L | {a2,b3} | {a2,b3} | D6
+D6 | R | {a3,b4} | {a3,b4} | D7
+D6 | UR | {a3,b4} | {a3,b4} | D7
+D7 | DR | {a3,b4} | {a3,b4} | D7
+D7 | R | {a3,b4} | {a3,b4} | D7
+D7 | UR | {a3,b4} | {a3,b4} | D7

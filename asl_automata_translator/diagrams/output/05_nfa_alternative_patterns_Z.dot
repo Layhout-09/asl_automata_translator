@@ -16,8 +16,8 @@ digraph "Z stroke NFA" {
   "b3";
   "b4" [shape=doublecircle];
   __start -> "q0";
-  "q0" -> "a0" [label="ε"];
   "q0" -> "b0" [label="ε"];
+  "q0" -> "a0" [label="ε"];
   "a0" -> "a1" [label="DR, R, UR"];
   "a1" -> "a1" [label="DR, R, UR"];
   "a1" -> "a2" [label="D, DL, L"];

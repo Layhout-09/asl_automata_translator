@@ -3,11 +3,11 @@
  "split_mode": "recording-level (NOT participant-independent)",
  "seed": 0,
  "C": 10.0,
- "trained_at": "2026-12-03T15:16:37",
+ "trained_at": "2026-12-06T16:37:17",
  "counts": {
-  "train": 45,
-  "val": 15,
-  "test": 15
+  "train": 52,
+  "val": 17,
+  "test": 17
  },
  "participants": {
   "train": [
@@ -29,7 +29,7 @@
      "precision": 1.0,
      "recall": 1.0,
      "f1-score": 1.0,
-     "support": 2.0
+     "support": 4.0
     },
     "J": {
      "precision": 1.0,
@@ -71,7 +71,7 @@
      "precision": 1.0,
      "recall": 1.0,
      "f1-score": 1.0,
-     "support": 2.0
+     "support": 4.0
     },
     "J": {
      "precision": 1.0,

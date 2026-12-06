@@ -13,8 +13,8 @@ digraph "J stroke NFA" {
   "b1";
   "b2" [shape=doublecircle];
   __start -> "q0";
-  "q0" -> "a0" [label="ε"];
   "q0" -> "b0" [label="ε"];
+  "q0" -> "a0" [label="ε"];
   "a0" -> "a1" [label="D"];
   "a1" -> "a1" [label="D"];
   "a1" -> "a2" [label="DL, L, UL"];
